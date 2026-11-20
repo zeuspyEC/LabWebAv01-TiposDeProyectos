@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11205.157
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ConsoleApp", "ConsoleApp\ConsoleApp.csproj", "{3B6C1E2A-7D41-4F0B-9C58-2A1D6E8F4B10}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DesktopApp", "DesktopApp\DesktopApp.csproj", "{5D2E8F4C-1A63-4B7E-8F02-6C9B3D1E7A21}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApp", "WebApp\WebApp.csproj", "{400A4A03-53BE-4DB1-B243-2C3334A2AFCC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BaseDatos", "BaseDatos", "{8E1F0A7B-3C2D-4E5F-9A6B-7C8D9E0F1A2B}"
+	ProjectSection(SolutionItems) = preProject
+		BaseDatos\BDD_PoliMusic.sql = BaseDatos\BDD_PoliMusic.sql
+		BaseDatos\UsuarioPropio.sql = BaseDatos\UsuarioPropio.sql
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3B6C1E2A-7D41-4F0B-9C58-2A1D6E8F4B10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B6C1E2A-7D41-4F0B-9C58-2A1D6E8F4B10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B6C1E2A-7D41-4F0B-9C58-2A1D6E8F4B10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B6C1E2A-7D41-4F0B-9C58-2A1D6E8F4B10}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D2E8F4C-1A63-4B7E-8F02-6C9B3D1E7A21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D2E8F4C-1A63-4B7E-8F02-6C9B3D1E7A21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D2E8F4C-1A63-4B7E-8F02-6C9B3D1E7A21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D2E8F4C-1A63-4B7E-8F02-6C9B3D1E7A21}.Release|Any CPU.Build.0 = Release|Any CPU
+		{400A4A03-53BE-4DB1-B243-2C3334A2AFCC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{400A4A03-53BE-4DB1-B243-2C3334A2AFCC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{400A4A03-53BE-4DB1-B243-2C3334A2AFCC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{400A4A03-53BE-4DB1-B243-2C3334A2AFCC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
