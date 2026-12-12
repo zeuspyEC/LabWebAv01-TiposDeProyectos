@@ -42,3 +42,7 @@ Comprobar el puerto antes de ejecutar:
 ```powershell
 Test-NetConnection localhost -Port 1433
 ```
+
+## Licencia
+
+[MIT](LICENSE) © 2026 zeuspyEC. Trabajo individual de la asignatura Aplicaciones Web Avanzadas (EPN): el código propio es MIT. El código que generan las plantillas de Visual Studio y los paquetes NuGet (`Microsoft.Data.SqlClient`) conservan sus licencias.
